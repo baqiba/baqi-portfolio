@@ -136,6 +136,26 @@ window.PROJECTS = [
     ]
   },
   {
+    slug: "be-here",
+    title: "Be Here",
+    year: "2017",
+    type: "Documentary",
+    description: "The documentary of the A4 Artist in Residence International Exchange Program in 2017.",
+    details: ["Medium: video", "Duration: 21 min 21 sec", "Size: variable size"],
+    video: "338464656",
+    images: [
+      "be-here-01.jpg",
+      "be-here-02.jpg",
+      "be-here-03.jpg",
+      "be-here-04.jpg",
+      "be-here-05.jpg",
+      "be-here-06.jpg",
+      "be-here-07.jpg",
+      "be-here-08.jpg",
+      "be-here-09.jpg"
+    ]
+  },
+  {
     slug: "what-is-it",
     title: "What is it??",
     year: "2017",
