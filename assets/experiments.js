@@ -23,6 +23,19 @@ const list = document.querySelector("#audio-visual-list");
 videos.forEach(([title, id]) => {
   const item = document.createElement("section");
   item.className = "experiment-video";
-  item.innerHTML = `<h2>${title}</h2><iframe src="https://player.bilibili.com/player.html?${id}&page=1&high_quality=1&danmaku=0" loading="lazy" allowfullscreen title="${title}"></iframe>`;
+  const playerUrl = `https://player.bilibili.com/player.html?${id}&page=1&high_quality=1&danmaku=0&autoplay=1`;
+  item.innerHTML = `<h2>${title}</h2><div class="experiment-player" data-title="${title}" data-src="${playerUrl}"><button type="button" aria-label="Play ${title}"><span class="play-symbol">▶</span><span>Play video</span></button></div>`;
   list.appendChild(item);
+});
+
+list.addEventListener("click", event => {
+  const button = event.target.closest(".experiment-player button");
+  if (!button) return;
+  const player = button.closest(".experiment-player");
+  const iframe = document.createElement("iframe");
+  iframe.src = player.dataset.src;
+  iframe.allowFullscreen = true;
+  iframe.allow = "autoplay; fullscreen; picture-in-picture";
+  iframe.title = player.dataset.title;
+  player.replaceChildren(iframe);
 });
