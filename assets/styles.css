@@ -47,6 +47,7 @@ footer{border-top:1px solid var(--line);border-bottom:0;margin-top:60px}
 .gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:22px}
 .gallery figure{grid-column:span 6;margin:0}
 .gallery figure:nth-child(3n){grid-column:2/span 10}
+.image-section:last-child .gallery figure{grid-column:span 6}
 .gallery img{display:block;width:100%;height:auto;background:#ddd}
 .media-placeholder{min-height:55vh;display:grid;place-items:center;border:1px solid var(--line);color:var(--muted);margin-bottom:70px;background:#eee}
 .image-placeholder{min-height:32vh}
