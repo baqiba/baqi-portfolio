@@ -102,7 +102,7 @@ window.PROJECTS = [
     type: "Live cinematic performance",
     description: "A live performance structured as a message sent to the artist's computer about what happened while it was away for repair. Found footage reflects how fragmented information is distributed through subjective consciousness inside networked environments. A webcam functions as both image source and sensor, generating a second layer of sound in real time.",
     details: ["Medium: webcam, found footage, computer and custom Max/MSP program", "Size: variable"],
-    video: "",
+    video: "337183035",
     images: ["message-01.jpg", "message-02.jpg"]
   },
   {
