@@ -1,0 +1,28 @@
+const videos = [
+  ["And The Winner Is | 众生", "bvid=BV1Zb421B76p"],
+  ["莎头 | 我会等 | 一切如愿", "bvid=BV1Qb421b7C9"],
+  ["INTP听说博士生没有暑假后的碎碎念", "bvid=BV1cP411r7wg"],
+  ["伦敦 雨天 窗外", "bvid=BV1AV4y1h7ZW"],
+  ["南欧度假-猴子代表我的心", "bvid=BV1ta4y1u7XA"],
+  ["INTP眼中的当代群像：我们何尝不是谁的AI", "bvid=BV1VL411e7Hh"],
+  ["论文没写完但是很无聊：搞了个程序看看哪首歌能把魔方拼完", "bvid=BV1d84y1M7K3"],
+  ["周五晚上天线宝宝和二手玫瑰哪一个更能解忧？", "bvid=BV1V24y177pn"],
+  ["INTP躺着的时候都在想什么", "bvid=BV1Fv4y157ZP"],
+  ["INTP摆烂", "bvid=BV1mY4y197oM"],
+  ["INTP睡醒之后：一切都疯批得很和谐", "bvid=BV1xX4y1S78Y"],
+  ["INTP在读博士写论文的状态", "bvid=BV1784y1N74C"],
+  ["当一个INTP想做一个视频", "bvid=BV1Sx4y1K7nm"],
+  ["聊天记录中的分享 — 异地，日落", "bvid=BV1f54y1d7aB"],
+  ["威海秋季海边旅行_现场乱放素材版", "bvid=BV1vb4y1h7vF"],
+  ["时代在召唤", "bvid=BV1gp4y1S7Wn"],
+  ["法语歌 《我爱你，也不爱你》 自制MV", "aid=242750758"]
+];
+
+const list = document.querySelector("#audio-visual-list");
+
+videos.forEach(([title, id]) => {
+  const item = document.createElement("section");
+  item.className = "experiment-video";
+  item.innerHTML = `<h2>${title}</h2><iframe src="https://player.bilibili.com/player.html?${id}&page=1&high_quality=1&danmaku=0" loading="lazy" allowfullscreen title="${title}"></iframe>`;
+  list.appendChild(item);
+});
