@@ -62,7 +62,8 @@ window.PROJECTS = [
     type: "Documentary",
     description: "A documentary made in 2021 as a continuation of the Be Here series.",
     details: ["Medium: video", "Size: variable size"],
-    video: "1248634687"
+    video: "1248634687",
+    images: ["shake-shake-installation.jpeg"]
   },
   {
     slug: "in-the-name-of-love",
