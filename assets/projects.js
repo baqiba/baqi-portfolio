@@ -69,7 +69,7 @@ window.PROJECTS = [
     ],
     details: [
       "Keywords: live art, narratives, cybernetic cinema, real-time computer film, non-linear and multi-layer interactions, system",
-      "Materials: moving images, lasers, LED strips, Arduino Uno board, microphone, piezo sensors, speakers, webcam, computational program, audience and wood",
+      "Medium: moving images, lasers, LED strips, Arduino Uno board, microphone, piezo sensors, speakers, webcam, computational program, audience and wood",
       "Size: variable"
     ],
     videos: ["462619291", "462636268"],
