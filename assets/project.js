@@ -28,6 +28,26 @@ if (!project) {
     <div class="gallery">
       ${project.images.map((image, i) => `<figure><img src="../../assets/images/${image}" alt="${project.title}, image ${i + 1}" loading="lazy"></figure>`).join("")}
     </div>` : "");
+  const description = `
+    <section class="project-info">
+      <h2>Description</h2>
+      <div>${(Array.isArray(project.description) ? project.description : [project.description]).map(paragraph => `<p>${paragraph}</p>`).join("")}</div>
+    </section>`;
+  const customContent = project.customOrder === "squandering" ? `
+    <section class="image-section">
+      <h2>Photography</h2>
+      <div class="gallery">
+        ${project.photographyImages.map((image, i) => `<figure><img src="../../assets/images/${image}" alt="${project.title}, photograph ${i + 1}" loading="lazy"></figure>`).join("")}
+      </div>
+    </section>
+    ${description}
+    <section class="image-section">
+      <h2>Box Sketch</h2>
+      <div class="gallery">
+        ${project.sketchImages.map((image, i) => `<figure><img src="../../assets/images/${image}" alt="${project.title}, box sketch ${i + 1}" loading="lazy"></figure>`).join("")}
+      </div>
+    </section>
+    ${video}` : "";
 
   root.innerHTML = `
     <article class="project-page">
@@ -37,11 +57,6 @@ if (!project) {
         <time>${project.year}</time>
         ${details ? `<ul class="project-meta">${details}</ul>` : ""}
       </header>
-      ${video}
-      <section class="project-info">
-        <h2>Description</h2>
-        <div>${(Array.isArray(project.description) ? project.description : [project.description]).map(paragraph => `<p>${paragraph}</p>`).join("")}</div>
-      </section>
-      ${images}
+      ${customContent || `${video}${description}${images}`}
     </article>`;
 }
