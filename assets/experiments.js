@@ -20,11 +20,12 @@ const videos = [
 
 const list = document.querySelector("#audio-visual-list");
 
-videos.forEach(([title, id]) => {
+videos.forEach(([title, id], index) => {
   const item = document.createElement("section");
   item.className = "experiment-video";
   const playerUrl = `https://player.bilibili.com/player.html?${id}&page=1&high_quality=1&danmaku=0&autoplay=1`;
-  item.innerHTML = `<h2>${title}</h2><div class="experiment-player" data-title="${title}" data-src="${playerUrl}"><button type="button" aria-label="Play ${title}"><span class="play-symbol">▶</span><span>Play video</span></button></div>`;
+  const thumbnail = String(index + 1).padStart(2, "0");
+  item.innerHTML = `<h2>${title}</h2><div class="experiment-player" data-title="${title}" data-src="${playerUrl}"><img src="../assets/images/audio-visual/${thumbnail}.jpg" alt="${title} video cover" loading="lazy"><button type="button" aria-label="Play ${title}"><span class="play-symbol">▶</span><span>Play video</span></button></div>`;
   list.appendChild(item);
 });
 
