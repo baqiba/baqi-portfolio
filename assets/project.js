@@ -12,11 +12,11 @@ if (!project) {
   const video = videoIds.length ? videoIds.map((id, i) => `
     <div class="video-frame">
       <iframe src="https://player.vimeo.com/video/${id}?title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${project.title}${videoIds.length > 1 ? `, video ${i + 1}` : ""}"></iframe>
-    </div>`).join("") : `<div class="media-placeholder"><span>Video to be added</span></div>`;
+    </div>`).join("") : "";
   const images = (project.images || []).length ? `
     <div class="gallery">
       ${project.images.map((image, i) => `<figure><img src="../../assets/images/${image}" alt="${project.title}, image ${i + 1}" loading="lazy"></figure>`).join("")}
-    </div>` : `<div class="media-placeholder image-placeholder"><span>Images to be added</span></div>`;
+    </div>` : "";
 
   root.innerHTML = `
     <article class="project-page">
