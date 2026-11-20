@@ -35,11 +35,12 @@ if (!project) {
         <p class="eyebrow">${project.type}</p>
         <h1>${project.title}</h1>
         <time>${project.year}</time>
+        ${details ? `<ul class="project-meta">${details}</ul>` : ""}
       </header>
       ${video}
       <section class="project-info">
         <h2>Description</h2>
-        <div>${(Array.isArray(project.description) ? project.description : [project.description]).map(paragraph => `<p>${paragraph}</p>`).join("")}${details ? `<ul>${details}</ul>` : ""}</div>
+        <div>${(Array.isArray(project.description) ? project.description : [project.description]).map(paragraph => `<p>${paragraph}</p>`).join("")}</div>
       </section>
       ${images}
     </article>`;
