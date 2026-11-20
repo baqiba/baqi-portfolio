@@ -60,7 +60,7 @@ window.PROJECTS = [
     title: "Shake Shake",
     year: "2021",
     type: "Documentary",
-    description: "A documentary made in 2021 as a continuation of the Be Here series.",
+    description: "A documentary of the A4 Art Museum Artist Residency Program.",
     details: ["Medium: video", "Size: variable size"],
     video: "1248634687",
     images: ["shake-shake-installation.jpeg"]
