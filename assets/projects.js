@@ -5,12 +5,44 @@ window.PROJECTS = [
     year: "2025",
     type: "AI-generated moving image · Live cinematic performance",
     description: [
-      "This practice-led PhD project consists of two interconnected parts: an AI-generated moving image and a live cinematic performance. The moving image explores hauntology through AI-generated memory, speculative autobiography and the unstable temporalities of datasets; the live performance extends the work into a participatory space where audiences, environments, bodies and AI systems continuously reshape one another.",
-      "The pseudo-autobiographical moving image traces the life of the artist Fu Lanyaqi from childhood to a speculative posthuman future. Fu Lanyaqi is generated through divinatory interpretations of the artist's birth chart and processed through AI-driven predictive and generative systems, examining how identity, subjectivity and authorship are formed under external predictive frameworks."
+      "This work originates from a question that has become increasingly central to contemporary technological culture: if every aspect of an individual’s existence were translated into data, could artificial intelligence continue to operate this data in such a way that a version of “I” might persist within a technological system? Guided by this question, I Died Once, and I Live On is realised as a pseudo-autobiographical moving image that treats the database as an archival structure through which human identity can be generated, interpreted, and reassembled.",
+      "Adopting the perspective of a gallery-produced artist documentary, the work traces the life of the artist Fu Lanyaqi from childhood to a speculative posthuman future. The narrative begins with her early desire to become a machine, unfolds through her artistic development and conceptual shifts, and culminates in a future in which technological immortality has been achieved and she ultimately submits an application for death. Through this trajectory, the project reflects on how artistic concepts, creative identity, and authorship are continuously reconfigured as a life becomes increasingly entangled with technological systems.",
+      "Fu Lanyaqi is generated through divinatory interpretations of my own birth chart (BaZi) and processed within AI-driven predictive and generative systems. In this project, divination is treated as a non-human framework—a rule-based interpretive system that structures prediction and meaning outside human subjectivity. In parallel, AI functions as a contemporary non-human framework, operating through algorithmic logics that classify, forecast, and generate future possibilities. Together, these non-human frameworks shape the construction of the life narrative and provide an experimental context for examining how identity is formed under external predictive systems.",
+      "Through this pseudo-autobiographical structure, co-constructed by multiple non-human systems, the work critically explores how subjectivity is mediated, extended, and displaced when predictive and decision-making frameworks intervene in the formation of the self. At the same time, it interrogates how reality is no longer merely recorded by the database, but actively re-produced, expanded, and governed through it."
     ],
-    details: ["PhD practice", "Moving image and live cinematic performance"],
+    details: [],
     videos: ["1141876817", "1145423116"],
-    images: ["i-died-stills.jpg"]
+    imageSections: [
+      {
+        title: "Screenshots",
+        images: [
+          "i-died-title.png",
+          "i-died-still-01.png",
+          "i-died-still-02.jpg",
+          "i-died-still-03.jpg",
+          "i-died-still-04.jpg",
+          "i-died-still-05.jpg",
+          "i-died-still-06.jpg",
+          "i-died-still-07.jpg",
+          "i-died-still-08.jpg",
+          "i-died-still-09.png",
+          "i-died-still-10.png",
+          "i-died-still-11.jpg"
+        ]
+      },
+      {
+        title: "Installation Views",
+        images: [
+          "i-died-install-01.jpg",
+          "i-died-install-02.jpg",
+          "i-died-install-03.jpg",
+          "i-died-install-04.jpg",
+          "i-died-install-05.jpg",
+          "i-died-install-06.jpg",
+          "i-died-install-07.jpg"
+        ]
+      }
+    ]
   },
   {
     slug: "is-it-me",

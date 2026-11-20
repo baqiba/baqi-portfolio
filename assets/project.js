@@ -13,10 +13,17 @@ if (!project) {
     <div class="video-frame">
       <iframe src="https://player.vimeo.com/video/${id}?title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${project.title}${videoIds.length > 1 ? `, video ${i + 1}` : ""}"></iframe>
     </div>`).join("") : "";
-  const images = (project.images || []).length ? `
+  const imageSections = (project.imageSections || []).length ? project.imageSections.map(section => `
+    <section class="image-section">
+      <h2>${section.title}</h2>
+      <div class="gallery">
+        ${section.images.map((image, i) => `<figure><img src="../../assets/images/${image}" alt="${project.title}, ${section.title.toLowerCase()} ${i + 1}" loading="lazy"></figure>`).join("")}
+      </div>
+    </section>`).join("") : "";
+  const images = imageSections || ((project.images || []).length ? `
     <div class="gallery">
       ${project.images.map((image, i) => `<figure><img src="../../assets/images/${image}" alt="${project.title}, image ${i + 1}" loading="lazy"></figure>`).join("")}
-    </div>` : "";
+    </div>` : "");
 
   root.innerHTML = `
     <article class="project-page">
