@@ -134,5 +134,17 @@ window.PROJECTS = [
       "squandering-sketch-04.png",
       "squandering-sketch-06.png"
     ]
+  },
+  {
+    slug: "what-is-it",
+    title: "What is it??",
+    year: "2017",
+    type: "Moving image",
+    description: [
+      "With the advent of the digital age, we are addicted to huff and puff of information pleasure without introspection and resistance, so as to fill the reality gap. From news events to personal life, crazy growth of information instead of the meaning of existence by updating speed, when the inner noise of individual consciousness, whether we can continue to compromise?",
+      "It is made by using the screen recording, material collage, and effects processing etc. which is to make the feeling of facing information dramatize, then rehearse and perform everything on the computer desktop. Hope that can reflect the nothingness hidden in the reality gap and the information on the ‘canvas’ — the screen, which is to wake up staring at the screen viewer's self consciousness."
+    ],
+    details: ["Medium: moving image", "Size: variable size"],
+    video: "337180882"
   }
 ];
