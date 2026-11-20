@@ -111,7 +111,7 @@ window.PROJECTS = [
     year: "2019",
     type: "Online curation",
     description: "An interactive online exhibition game about searching for identity and location within a fragmented digital maze.",
-    details: ["Medium: Twine interactive web game", "Size: variable"],
+    details: ["Medium: Twine interactive web game"],
     game: "assets/games/digital-maze/index.html"
   },
   {
