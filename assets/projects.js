@@ -107,9 +107,9 @@ window.PROJECTS = [
   },
   {
     slug: "digital-maze",
-    title: "地窖妹子",
+    title: "Digital Maze",
     year: "2019",
-    type: "Interactive online game",
+    type: "Online curation",
     description: "An interactive online exhibition game about searching for identity and location within a fragmented digital maze.",
     details: ["Medium: Twine interactive web game", "Size: variable"],
     game: "assets/games/digital-maze/index.html"
