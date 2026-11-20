@@ -12,7 +12,7 @@ window.PROJECTS = [
     ],
     details: [],
     videos: ["1141876817", "1145423116"],
-    videoNotes: ["", "PW: idoailo"],
+    videoNotes: ["PW: idoailo", ""],
     imageSections: [
       {
         title: "Screenshots",
