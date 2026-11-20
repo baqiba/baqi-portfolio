@@ -56,6 +56,15 @@ window.PROJECTS = [
     images: ["is-it-me-is-it-you.png"]
   },
   {
+    slug: "shake-shake",
+    title: "Shake Shake",
+    year: "2021",
+    type: "Documentary",
+    description: "A documentary made in 2021 as a continuation of the Be Here series.",
+    details: ["Medium: video", "Size: variable size"],
+    video: "1248634687"
+  },
+  {
     slug: "in-the-name-of-love",
     title: "In the Name of Love / 以爱之名",
     year: "2020",
