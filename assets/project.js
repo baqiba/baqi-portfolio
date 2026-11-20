@@ -9,9 +9,13 @@ if (!project) {
   document.title = `${project.title} — Baqi Ba`;
   const details = (project.details || []).map(item => `<li>${item}</li>`).join("");
   const videoIds = project.videos || (project.video ? [project.video] : []);
+  const videoNotes = project.videoNotes || [];
   const video = videoIds.length ? videoIds.map((id, i) => `
-    <div class="video-frame">
-      <iframe src="https://player.vimeo.com/video/${id}?title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${project.title}${videoIds.length > 1 ? `, video ${i + 1}` : ""}"></iframe>
+    <div class="video-block">
+      <div class="video-frame">
+        <iframe src="https://player.vimeo.com/video/${id}?title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${project.title}${videoIds.length > 1 ? `, video ${i + 1}` : ""}"></iframe>
+      </div>
+      ${videoNotes[i] ? `<p class="video-note">${videoNotes[i]}</p>` : ""}
     </div>`).join("") : "";
   const imageSections = (project.imageSections || []).length ? project.imageSections.map(section => `
     <section class="image-section">
