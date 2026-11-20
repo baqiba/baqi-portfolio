@@ -1,0 +1,50 @@
+:root{--ink:#111;--muted:#6d6d6d;--line:#b8b8b8;--paper:#f7f7f5;--accent:#1e5eff;font-family:Arial,"Helvetica Neue",sans-serif;color:var(--ink);background:var(--paper);font-synthesis:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;font-size:16px;line-height:1.5}
+a{color:inherit;text-decoration:none}
+.site-header,footer{display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,4vw,64px);border-bottom:1px solid var(--line);font-size:.9rem}
+.site-header{position:sticky;top:0;z-index:10;background:rgba(247,247,245,.94);backdrop-filter:blur(12px)}
+.identity{font-weight:700;letter-spacing:-.02em}
+nav{display:flex;gap:24px}
+nav a:hover,nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:4px}
+main{padding:0 clamp(20px,4vw,64px)}
+.intro{min-height:58vh;display:flex;flex-direction:column;justify-content:flex-end;padding:80px 0 56px;border-bottom:1px solid var(--ink)}
+.eyebrow{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 22px}
+.intro h1,.about-page>h1{font-size:clamp(2.7rem,7vw,7.4rem);line-height:.94;letter-spacing:-.055em;font-weight:500;max-width:1200px;margin:0}
+.project-index{padding:44px 0 100px}
+.section-heading{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:22px}
+.section-heading h2{font-size:1rem;margin:0;text-transform:uppercase;letter-spacing:.08em}
+.section-heading span{color:var(--muted);font-size:.85rem}
+.project-list{border-top:1px solid var(--ink)}
+.project-row{display:grid;grid-template-columns:60px minmax(260px,1.5fr) minmax(180px,1fr) 90px;gap:20px;align-items:center;padding:23px 0;border-bottom:1px solid var(--line);transition:color .2s,padding-left .2s}
+.project-row:hover{color:var(--accent);padding-left:10px}
+.project-number,.project-type,.project-row time{color:var(--muted);font-size:.85rem}
+.project-title{font-size:clamp(1.2rem,2vw,2rem);letter-spacing:-.025em}
+.project-row time{text-align:right}
+footer{border-top:1px solid var(--line);border-bottom:0;margin-top:60px}
+.about-page{max-width:1300px;margin:auto;padding-top:10vw}
+.about-page>h1{max-width:1000px;margin-bottom:12vw}
+.about-sections{border-top:1px solid var(--ink)}
+.about-sections>section,.project-info{display:grid;grid-template-columns:minmax(180px,.55fr) minmax(0,1.45fr);gap:40px 80px;padding:35px 0;border-bottom:1px solid var(--line)}
+.about-sections h2,.project-info h2{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;margin:0}
+.about-sections p{max-width:720px;margin:0 0 18px;font-size:1.05rem}
+.cv-list p{display:grid;grid-template-columns:72px 1fr;gap:20px;margin-bottom:14px}
+.cv-list time{color:var(--muted)}
+.project-page{max-width:1400px;margin:auto;padding-top:8vw}
+.project-header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 30px;align-items:end;margin-bottom:70px}
+.project-header .eyebrow{grid-column:1/-1;margin-bottom:10px}
+.project-header h1{font-size:clamp(3rem,8vw,8.5rem);line-height:.9;letter-spacing:-.06em;font-weight:500;margin:0}
+.project-header time{font-size:1.1rem;color:var(--muted)}
+.video-frame{position:relative;width:min(100%,1100px);aspect-ratio:16/9;background:#111;margin:0 auto 70px}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.project-info{margin:0 0 80px;border-top:1px solid var(--ink)}
+.project-info p{max-width:720px;font-size:clamp(1.15rem,1.7vw,1.55rem);line-height:1.5;margin:0}
+.project-info ul{padding:0;list-style:none;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:22px}
+.gallery figure{grid-column:span 6;margin:0}
+.gallery figure:nth-child(3n){grid-column:2/span 10}
+.gallery img{display:block;width:100%;height:auto;background:#ddd}
+.media-placeholder{min-height:55vh;display:grid;place-items:center;border:1px solid var(--line);color:var(--muted);margin-bottom:70px;background:#eee}
+.image-placeholder{min-height:32vh}
+@media(max-width:760px){.site-header,footer{padding:18px 20px}.project-row{grid-template-columns:36px 1fr auto;gap:12px}.project-type{display:none}.project-row time{font-size:.75rem}.about-sections>section,.project-info{grid-template-columns:1fr;gap:18px}.project-header{grid-template-columns:1fr}.project-header time{margin-top:8px}.gallery{display:block}.gallery figure{margin-bottom:18px}.intro{min-height:48vh}}

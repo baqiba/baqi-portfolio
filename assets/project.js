@@ -1,0 +1,35 @@
+const pathParts = location.pathname.split("/").filter(Boolean);
+const slug = pathParts.at(-1) === "index.html" ? pathParts.at(-2) : pathParts.at(-1);
+const project = window.PROJECTS.find(item => item.slug === slug);
+const root = document.querySelector("#project-root");
+
+if (!project) {
+  root.innerHTML = "<h1>Project not found</h1>";
+} else {
+  document.title = `${project.title} — Baqi Ba`;
+  const details = (project.details || []).map(item => `<li>${item}</li>`).join("");
+  const videoIds = project.videos || (project.video ? [project.video] : []);
+  const video = videoIds.length ? videoIds.map((id, i) => `
+    <div class="video-frame">
+      <iframe src="https://player.vimeo.com/video/${id}?title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${project.title}${videoIds.length > 1 ? `, video ${i + 1}` : ""}"></iframe>
+    </div>`).join("") : `<div class="media-placeholder"><span>Video to be added</span></div>`;
+  const images = (project.images || []).length ? `
+    <div class="gallery">
+      ${project.images.map((image, i) => `<figure><img src="../../assets/images/${image}" alt="${project.title}, image ${i + 1}" loading="lazy"></figure>`).join("")}
+    </div>` : `<div class="media-placeholder image-placeholder"><span>Images to be added</span></div>`;
+
+  root.innerHTML = `
+    <article class="project-page">
+      <header class="project-header">
+        <p class="eyebrow">${project.type}</p>
+        <h1>${project.title}</h1>
+        <time>${project.year}</time>
+      </header>
+      ${video}
+      <section class="project-info">
+        <h2>Description</h2>
+        <div>${(Array.isArray(project.description) ? project.description : [project.description]).map(paragraph => `<p>${paragraph}</p>`).join("")}${details ? `<ul>${details}</ul>` : ""}</div>
+      </section>
+      ${images}
+    </article>`;
+}
