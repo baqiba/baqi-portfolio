@@ -106,6 +106,15 @@ window.PROJECTS = [
     ]
   },
   {
+    slug: "digital-maze",
+    title: "地窖妹子",
+    year: "2019",
+    type: "Interactive online game",
+    description: "An interactive online exhibition game about searching for identity and location within a fragmented digital maze.",
+    details: ["Medium: Twine interactive web game", "Size: variable"],
+    game: "assets/games/digital-maze/index.html"
+  },
+  {
     slug: "message-to-my-best-friend",
     title: "Message to My Best Friend",
     year: "2019",

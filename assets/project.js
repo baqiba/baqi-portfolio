@@ -17,6 +17,11 @@ if (!project) {
       </div>
       ${videoNotes[i] ? `<p class="video-note">${videoNotes[i]}</p>` : ""}
     </div>`).join("") : "";
+  const game = project.game ? `
+    <div class="game-block">
+      <iframe class="game-frame" src="../../${project.game}" allow="fullscreen" allowfullscreen title="${project.title}, interactive game"></iframe>
+      <a class="game-open" href="../../${project.game}" target="_blank" rel="noopener">Open game in full screen</a>
+    </div>` : "";
   const imageSections = (project.imageSections || []).length ? project.imageSections.map(section => `
     <section class="image-section">
       <h2>${section.title}</h2>
@@ -57,6 +62,6 @@ if (!project) {
         <time>${project.year}</time>
         ${details ? `<ul class="project-meta">${details}</ul>` : ""}
       </header>
-      ${customContent || `${video}${description}${images}`}
+      ${customContent || `${game}${video}${description}${images}`}
     </article>`;
 }
