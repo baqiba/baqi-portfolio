@@ -1,5 +1,20 @@
 window.PROJECTS = [
   {
+    slug: "keep-invisible",
+    title: "Keep Invisible",
+    year: "2026",
+    type: "Interactive browser game",
+    description: [
+      "Keep Invisible is a pixel-art journey shaped by the sound around its audience. Icelet, a small figure made of ice, moves through landscapes, homes, a school and a stage. In quiet, Icelet can continue towards a seed waiting at the end of the journey.",
+      "When the volume rises above 30 on the game’s relative volume scale, Icelet stops and begins to melt. Quiet allows the remaining body to move again, but cannot restore what has been lost. If Icelet melts completely, the scene stands still until the next sunrise, calculated from the player’s location with permission.",
+      "Play directly in your browser. Enable the microphone to respond to surrounding sound, or choose the demo controls. Sound is processed on your device without recording or uploading audio. The volume scale is a game input rather than a calibrated decibel measurement."
+    ],
+    details: ["Medium: browser game, pixel art, microphone input", "Character: Icelet", "Duration: variable"],
+    game: "projects/keep-invisible/play/",
+    gamePermissions: "microphone; geolocation; fullscreen",
+    images: []
+  },
+  {
     slug: "i-died-once",
     title: "I Died Once, and I Live On",
     year: "2025",

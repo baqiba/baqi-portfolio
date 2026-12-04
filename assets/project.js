@@ -19,7 +19,7 @@ if (!project) {
     </div>`).join("") : "";
   const game = project.game ? `
     <div class="game-block">
-      <iframe class="game-frame" src="../../${project.game}" allow="fullscreen" allowfullscreen title="${project.title}, interactive game"></iframe>
+      <iframe class="game-frame" src="../../${project.game}" allow="${project.gamePermissions || 'fullscreen'}" allowfullscreen title="${project.title}, interactive game"></iframe>
       <a class="game-open" href="../../${project.game}" target="_blank" rel="noopener">Open game in full screen</a>
     </div>` : "";
   const imageSections = (project.imageSections || []).length ? project.imageSections.map(section => `
