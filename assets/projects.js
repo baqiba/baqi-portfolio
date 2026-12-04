@@ -7,6 +7,8 @@ window.PROJECTS = [
     description: [
       "Keep Invisible is a pixel-art journey shaped by the sound around its audience. Icelet, a small figure made of ice, moves through landscapes, homes, a school and a stage. In quiet, Icelet can continue towards a seed waiting at the end of the journey.",
       "When the volume rises above 30 on the game’s relative volume scale, Icelet stops and begins to melt. Quiet allows the remaining body to move again, but cannot restore what has been lost. If Icelet melts completely, the scene stands still until the next sunrise, calculated from the player’s location with permission.",
+      "I created Keep Invisible while I was looking for work. During this period, I needed to present myself frequently and continuously, using self-presentation as a way to take part in professional competition. At the same time, I felt anxious about being seen and questioned this form of competition. Keep Invisible grew out of this conflict.",
+      "In the game, a small pixel-art ice character that I knew and loved as a child keeps walking forward. Walking is the only thing it needs to focus on. I hope this simple and repetitive action can briefly interrupt the rhythm of attention, comparison and self-presentation, and offer a moment of calm to others who share similar struggles.",
       "Play directly in your browser. Enable the microphone to respond to surrounding sound, or choose the demo controls. Sound is processed on your device without recording or uploading audio. The volume scale is a game input rather than a calibrated decibel measurement."
     ],
     details: ["Medium: browser game, pixel art, microphone input", "Character: Icelet", "Duration: variable"],
