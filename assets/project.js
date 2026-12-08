@@ -8,6 +8,7 @@ if (!project) {
 } else {
   document.title = `${project.title} — Baqi Ba`;
   const details = (project.details || []).map(item => `<li>${item}</li>`).join("");
+  const artworkTypes = (Array.isArray(project.type) ? project.type : [project.type]).join("<br>");
   const videoIds = project.videos || (project.video ? [project.video] : []);
   const videoNotes = project.videoNotes || [];
   const video = videoIds.length ? videoIds.map((id, i) => `
@@ -57,9 +58,11 @@ if (!project) {
   root.innerHTML = `
     <article class="project-page">
       <header class="project-header">
-        <p class="eyebrow">${project.type}</p>
         <h1>${project.title}</h1>
-        <time>${project.year}</time>
+        <div class="project-side">
+          <time>${project.year}</time>
+          <p class="project-type">${artworkTypes}</p>
+        </div>
         ${details ? `<ul class="project-meta">${details}</ul>` : ""}
       </header>
       ${customContent || `${game}${video}${description}${images}`}
