@@ -1,4 +1,9 @@
 const videos = [
+  {
+    title: "Slightly Windy Indoors",
+    playerUrl: "https://player.vimeo.com/video/1255167361?autoplay=1",
+    thumbnail: "https://i.vimeocdn.com/video/2237193327-f2b09d786164110390ecd549b0c118918da85920560b73370622e839c1992700-d_1280x720?region=us"
+  },
   ["And The Winner Is | 众生", "bvid=BV1Zb421B76p"],
   ["莎头 | 我会等 | 一切如愿", "bvid=BV1Qb421b7C9"],
   ["INTP听说博士生没有暑假后的碎碎念", "bvid=BV1cP411r7wg"],
@@ -20,12 +25,15 @@ const videos = [
 
 const list = document.querySelector("#audio-visual-list");
 
-videos.forEach(([title, id], index) => {
+videos.forEach((video, index) => {
+  const isVimeo = !Array.isArray(video);
+  const title = isVimeo ? video.title : video[0];
+  const id = isVimeo ? null : video[1];
   const item = document.createElement("section");
   item.className = "experiment-video";
-  const playerUrl = `https://player.bilibili.com/player.html?${id}&page=1&high_quality=1&danmaku=0&autoplay=1`;
-  const thumbnail = String(index + 1).padStart(2, "0");
-  item.innerHTML = `<h2>${title}</h2><div class="experiment-player" data-title="${title}" data-src="${playerUrl}"><img src="../assets/images/audio-visual/${thumbnail}.jpg" alt="${title} video cover" loading="lazy"><button type="button" aria-label="Play ${title}"><span class="play-symbol">▶</span><span>Play video</span></button></div>`;
+  const playerUrl = isVimeo ? video.playerUrl : `https://player.bilibili.com/player.html?${id}&page=1&high_quality=1&danmaku=0&autoplay=1`;
+  const thumbnail = isVimeo ? video.thumbnail : `../assets/images/audio-visual/${String(index).padStart(2, "0")}.jpg`;
+  item.innerHTML = `<h2>${title}</h2><div class="experiment-player" data-title="${title}" data-src="${playerUrl}"><img src="${thumbnail}" alt="${title} video cover" loading="lazy"><button type="button" aria-label="Play ${title}"><span class="play-symbol">▶</span><span>Play video</span></button></div>`;
   list.appendChild(item);
 });
 
