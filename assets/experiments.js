@@ -2,7 +2,7 @@ const videos = [
   {
     title: "我妈说了塑料袋留着有用",
     playerUrl: "https://player.bilibili.com/player.html?bvid=BV1awUPzMEPW&page=1&high_quality=1&danmaku=0&autoplay=1",
-    thumbnail: "https://i2.hdslb.com/bfs/archive/257b27b88e4f656c25bf560be953de257ad2abdf.jpg"
+    thumbnail: "../assets/images/audio-visual/00.jpg"
   },
   ["And The Winner Is | 众生", "bvid=BV1Zb421B76p"],
   ["莎头 | 我会等 | 一切如愿", "bvid=BV1Qb421b7C9"],
