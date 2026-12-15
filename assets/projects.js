@@ -1,5 +1,15 @@
 window.PROJECTS = [
   {
+    slug: "to-meet-to-hang-out-to-create-to-go",
+    title: "To Meet, To Hang Out, To Create, To Go",
+    year: "2026",
+    type: "Documentary",
+    description: "<em>To Meet, To Hang Out, To Create, To Go</em> is a documentary work drawing on the archives of the artist residency programme at A4 Art Museum over the past 14 years. From my perspective as a computational art practitioner and an observer of the residency programme, I explore the documentation of field visits, creative processes and everyday life during the residencies, asking: as everything increasingly becomes data, what cannot be created through the digital, computation and AI?",
+    details: [],
+    video: "1255400571",
+    images: []
+  },
+  {
     slug: "keep-invisible",
     title: "Keep Invisible",
     year: "2026",
