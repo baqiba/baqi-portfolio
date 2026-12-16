@@ -36,9 +36,11 @@ if (!project) {
       </div>
     </section>`).join("") : "";
   const images = imageSections || ((project.images || []).length ? `
+    ${project.imagesTitle ? `<section class="image-section"><h2>${project.imagesTitle}</h2>` : ""}
     <div class="gallery">
       ${project.images.map((image, i) => `<figure><img src="../../assets/images/${image}" alt="${project.title}, image ${i + 1}" loading="lazy"></figure>`).join("")}
-    </div>` : "");
+    </div>
+    ${project.imagesTitle ? "</section>" : ""}` : "");
   const description = `
     <section class="project-info">
       <h2>Description</h2>
