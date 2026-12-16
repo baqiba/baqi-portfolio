@@ -23,6 +23,11 @@ if (!project) {
       <iframe class="game-frame" src="../../${project.game}" allow="${project.gamePermissions || 'fullscreen'}" allowfullscreen title="${project.title}, interactive game"></iframe>
       <a class="game-open" href="../../${project.game}" target="_blank" rel="noopener">Open game in full screen</a>
     </div>` : "";
+  const embeddedTool = project.embeddedTool ? `
+    <section class="embedded-tool">
+      <p class="embedded-tool-note">${project.embeddedToolNote || ""}</p>
+      <iframe class="embedded-tool-frame" src="../../${project.embeddedTool}" allow="camera; fullscreen" allowfullscreen title="Interval — Video & Live Sequencer"></iframe>
+    </section>` : "";
   const imageSections = (project.imageSections || []).length ? project.imageSections.map(section => `
     <section class="image-section">
       <h2>${section.title}</h2>
@@ -65,6 +70,6 @@ if (!project) {
         </div>
         ${details ? `<ul class="project-meta">${details}</ul>` : ""}
       </header>
-      ${customContent || `${game}${video}${description}${images}`}
+      ${customContent || `${game}${video}${description}${embeddedTool}${images}`}
     </article>`;
 }

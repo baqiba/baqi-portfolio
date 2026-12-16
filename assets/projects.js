@@ -124,6 +124,8 @@ window.PROJECTS = [
     details: ["Medium: Kinect V1, webcam, moving image", "Size: variable"],
     video: "359036523",
     videoNotes: ["PW: sdaa"],
+    embeddedTool: "tools/interval/",
+    embeddedToolNote: "I developed the original framework in Max/MSP for this performance and have since reorganised it as a web-based version, available to use below.",
     images: [
       "self-directed-yellow.jpg",
       "self-directed-cloud.jpg",
