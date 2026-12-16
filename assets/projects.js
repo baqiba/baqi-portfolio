@@ -116,7 +116,7 @@ window.PROJECTS = [
     slug: "self-directed",
     title: "Self Directed and Acted / 自导自演",
     year: "2019",
-    type: "Computationally Based Expanded Cinema",
+    type: ["Computationally Based Expanded Cinema", "Cinematic Tools"],
     description: [
       "A short film about the relationship among screen, viewers and self. Its cinematic-play system was created through coding by me, which can play edited videos and live videos in sequence and automatically. From 8:25 to 10:48 is the live part in real exhibiting scene; the small screen is recording from the real exhibiting scene.",
       "Screen is the most important media for people to obtain information nowadays. However, when screen is just a piece of artificial light source with electricity, will the relationship among people, space and the objects in the space be enlarged? What is the most real illusion people got from screen?"
@@ -124,7 +124,7 @@ window.PROJECTS = [
     details: ["Medium: Kinect V1, webcam, moving image", "Size: variable"],
     video: "359036523",
     videoNotes: ["PW: sdaa"],
-    embeddedTool: "tools/interval/",
+    embeddedTool: "tools/interval/?v=20261216latest",
     embeddedToolNote: "I developed the original framework in Max/MSP for this cinematic practice and have since reorganised it as a web-based version, available to use below.",
     images: [
       "self-directed-yellow.jpg",
