@@ -98,7 +98,8 @@ window.PROJECTS = [
     description: "A documentary of the A4 Art Museum Artist Residency Program.",
     details: ["Medium: video", "Size: variable size"],
     video: "1248634687",
-    images: ["shake-shake-installation.jpeg"]
+    imagesTitle: "Exhibition View",
+    images: ["shake-shake-exhibition-view.png"]
   },
   {
     slug: "in-the-name-of-love",
