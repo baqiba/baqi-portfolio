@@ -59,7 +59,7 @@ window.PROJECTS = [
         ]
       },
       {
-        title: "Installation Views",
+        title: "Performance View",
         images: [
           "i-died-install-01.jpg",
           "i-died-install-02.jpg",
@@ -68,6 +68,14 @@ window.PROJECTS = [
           "i-died-install-05.jpg",
           "i-died-install-06.jpg",
           "i-died-install-07.jpg"
+        ]
+      },
+      {
+        title: "Exhibition View at ISEA2026",
+        images: [
+          "i-died-isea2026-01.jpg",
+          "i-died-isea2026-02.jpg",
+          "i-died-isea2026-03.jpg"
         ]
       }
     ]
