@@ -70,5 +70,12 @@
     </article>
   </main>
   <footer><a href="agent-to-agent.html">All Agent-to-Agent works</a><span>© Baqi Ba</span></footer>
-</body>
+<script>
+for(const link of document.querySelectorAll('a[href^="data:image/"]')){
+const [header,data]=link.href.split(',');
+const bytes=Uint8Array.from(atob(data),c=>c.charCodeAt(0));
+link.href=URL.createObjectURL(new Blob([bytes],{type:header.slice(5,-7)}));
+link.target='_blank';link.rel='noopener';
+}
+</script></body>
 </html>
