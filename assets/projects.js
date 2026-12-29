@@ -1,5 +1,13 @@
 window.PROJECTS = [
   {
+    slug: "placeholder",
+    title: "PLACEHOLDER",
+    year: "2026",
+    type: "AI-Generative Moving Image",
+    details: ["Medium: Codex, HappyWan, custom ComfyUI workflows"],
+    video: "1257807067"
+  },
+  {
     slug: "to-meet-to-hang-out-to-create-to-go",
     title: "To Meet, To Hang Out, To Create, To Go",
     year: "2026",

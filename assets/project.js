@@ -41,11 +41,11 @@ if (!project) {
       ${project.images.map((image, i) => `<figure><img src="../../assets/images/${image}" alt="${project.title}, image ${i + 1}" loading="lazy"></figure>`).join("")}
     </div>
     ${project.imagesTitle ? "</section>" : ""}` : "");
-  const description = `
+  const description = project.description?.length ? `
     <section class="project-info">
       <h2>Description</h2>
       <div>${(Array.isArray(project.description) ? project.description : [project.description]).map(paragraph => `<p>${paragraph}</p>`).join("")}</div>
-    </section>`;
+    </section>` : "";
   const customContent = project.customOrder === "squandering" ? `
     <section class="image-section">
       <h2>Photography</h2>
