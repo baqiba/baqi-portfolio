@@ -5,7 +5,7 @@ window.PROJECTS = [
     year: "2026",
     type: "AI-Generative Moving Image",
     description: "Placeholder uses the green screen as a critical device to question what becomes absent in an age of technologically driven visual abundance. Conventionally designed to disappear in post-production, the green screen becomes visible here, occupying the very world it is intended to construct. Created through generative AI, the work turns the technology of image production back upon itself.",
-    details: ["Medium: Codex, HappyWan, custom ComfyUI workflows"],
+    duration: "2 min 55 sec",
     video: "1257807067",
     imagesTitle: "Screenshots",
     images: [

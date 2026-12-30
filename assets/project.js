@@ -69,6 +69,7 @@ if (!project) {
         <div class="project-side">
           <time>${project.year}</time>
           <p class="project-type">${artworkTypes}</p>
+          ${project.duration ? `<p class="project-type">${project.duration}</p>` : ""}
         </div>
         ${details ? `<ul class="project-meta">${details}</ul>` : ""}
       </header>
