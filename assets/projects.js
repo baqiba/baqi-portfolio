@@ -73,7 +73,6 @@ window.PROJECTS = [
       {
         title: "Screenshots",
         images: [
-          "i-died-title.png",
           "i-died-still-01.png",
           "i-died-still-02.jpg",
           "i-died-still-03.jpg",
@@ -109,6 +108,10 @@ window.PROJECTS = [
             ]
           }
         ]
+      },
+      {
+        title: "Posters for Promotion",
+        images: ["i-died-title.png"]
       },
       {
         title: "Performance View",
