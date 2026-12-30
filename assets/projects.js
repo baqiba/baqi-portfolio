@@ -88,6 +88,19 @@ window.PROJECTS = [
         ]
       },
       {
+        title: "Technical Rider",
+        paragraphs: [
+          "<em>I Died Once, and I Live On</em> is available in two formats: a fixed screening version and a live cinematic performance.",
+          "<strong>Credits</strong><br>Baqi Ba, 2025.",
+          "<strong>Production Tools</strong><br>The moving image was created using custom ComfyUI workflows with Wan Video for image generation, alongside ChatGPT and DeepSeek.",
+          "<strong>Screening — Format</strong><br>Use the screening file provided by the artist. TouchDesigner is not required for this version.",
+          "<strong>Screening — Display and Sound</strong><br>Play the file locally on a screen or through a projector at its original aspect ratio and playback speed, without cropping or visible controls. Route the soundtrack through the venue’s sound system. Check framing, playback and sound levels before the screening.",
+          "<strong>Live Cinematic Performance — Computer and Software</strong><br>The performance computer must have TouchDesigner installed. Confirm the required version and who will provide the computer with the artist before the event. Test the performance project on that computer during setup.",
+          "<strong>Live Cinematic Performance — Display and Sound</strong><br>Connect the performance computer to the venue’s screen or projector and sound system. Confirm the video and audio connections in advance, and test both outputs during the technical rehearsal.",
+          "<strong>Live Cinematic Performance — Space and Power</strong><br>Agree on a location for the performance station with access to power and a clear cable route to the display and sound equipment. Allow time for setup, a soundcheck and a full technical run-through."
+        ]
+      },
+      {
         title: "Performance View",
         images: [
           "i-died-install-01.jpg",
@@ -100,7 +113,7 @@ window.PROJECTS = [
         ]
       },
       {
-        title: "Exhibition View at ISEA2026",
+        title: "Screening at ICRA 2026",
         images: [
           "i-died-isea2026-01.jpg",
           "i-died-isea2026-02.jpg",
