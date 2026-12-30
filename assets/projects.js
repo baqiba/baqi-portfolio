@@ -91,7 +91,7 @@ window.PROJECTS = [
         title: "Technical Rider",
         groups: [
           { label: "Credits", text: "Baqi Ba, 2025." },
-          { label: "Production Tools", text: "Custom ComfyUI workflows with Wan Video for image generation, alongside ChatGPT and DeepSeek." },
+          { label: "Production Tools", text: "Custom ComfyUI workflows with WanVideo for image generation, alongside ChatGPT and DeepSeek." },
           { text: "<em>I Died Once, and I Live On</em> is available in two formats: a fixed screening version and a live cinematic performance." },
           {
             heading: "Screening",
