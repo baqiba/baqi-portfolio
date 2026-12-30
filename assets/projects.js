@@ -67,7 +67,7 @@ window.PROJECTS = [
       "Through this pseudo-autobiographical structure, co-constructed by multiple non-human systems, the work critically explores how subjectivity is mediated, extended, and displaced when predictive and decision-making frameworks intervene in the formation of the self. At the same time, it interrogates how reality is no longer merely recorded by the database, but actively re-produced, expanded, and governed through it."
     ],
     details: [],
-    videos: ["1141876817", "1145423116"],
+    videos: ["1141876817"],
     videoNotes: ["PW: idoailo", ""],
     imageSections: [
       {
@@ -115,6 +115,7 @@ window.PROJECTS = [
       },
       {
         title: "Performance View",
+        video: "1145423116",
         images: [
           "i-died-install-01.jpg",
           "i-died-install-02.jpg",

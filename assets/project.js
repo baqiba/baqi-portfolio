@@ -11,13 +11,14 @@ if (!project) {
   const artworkTypes = (Array.isArray(project.type) ? project.type : [project.type]).join("<br>");
   const videoIds = project.videos || (project.video ? [project.video] : []);
   const videoNotes = project.videoNotes || [];
-  const video = videoIds.length ? videoIds.map((id, i) => `
+  const renderVideo = (id, title, note) => `
     <div class="video-block">
       <div class="video-frame">
-        <iframe src="https://player.vimeo.com/video/${id}?title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${project.title}${videoIds.length > 1 ? `, video ${i + 1}` : ""}"></iframe>
+        <iframe src="https://player.vimeo.com/video/${id}?title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${title}"></iframe>
       </div>
-      ${videoNotes[i] ? `<p class="video-note">${videoNotes[i]}</p>` : ""}
-    </div>`).join("") : "";
+      ${note ? `<p class="video-note">${note}</p>` : ""}
+    </div>`;
+  const video = videoIds.map((id, i) => renderVideo(id, `${project.title}${videoIds.length > 1 ? `, video ${i + 1}` : ""}`, videoNotes[i])).join("");
   const game = project.game ? `
     <div class="game-block">
       <iframe class="game-frame" src="../../${project.game}" allow="${project.gamePermissions || 'fullscreen'}" allowfullscreen title="${project.title}, interactive game"></iframe>
@@ -40,6 +41,7 @@ if (!project) {
       <div class="gallery">
         ${section.images.map((image, i) => `<figure><img src="../../assets/images/${image}" alt="${project.title}, ${section.title.toLowerCase()} ${i + 1}" loading="lazy"></figure>`).join("")}
       </div>
+      ${section.video ? renderVideo(section.video, `${project.title}, ${section.title}`) : ""}
     </section>`).join("") : "";
   const images = imageSections || ((project.images || []).length ? `
     ${project.imagesTitle ? `<section class="image-section"><h2>${project.imagesTitle}</h2>` : ""}
