@@ -113,7 +113,7 @@ window.PROJECTS = [
         ]
       },
       {
-        title: "Screening at ICRA 2026",
+        title: "Screening at ISEA2026",
         images: [
           "i-died-isea2026-01.jpg",
           "i-died-isea2026-02.jpg",
