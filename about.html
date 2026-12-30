@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About — Baqi Ba</title>
   <link rel="stylesheet" href="assets/styles.css?v=20261208types2">
+  <style>
+    .education-section .cv-list p{grid-template-columns:7.5em minmax(0,1fr)}
+    @media(max-width:480px){.education-section .cv-list p{grid-template-columns:6.7em minmax(0,1fr);gap:12px}}
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -19,10 +23,10 @@
       </section>
       <section class="education-section">
         <h2>Education</h2>
-        <div class="education-list">
-          <p>PhD, Media and Communications<br>Goldsmiths, University of London<br>2022–Present</p>
-          <p>MFA, Computational Arts<br>Goldsmiths, University of London<br>2018–2020</p>
-          <p>BFA, Digital Media Art<br>Sichuan Normal University<br>2013–2017</p>
+        <div class="cv-list">
+          <p><span><time datetime="2022">2022</time><strong>–Present</strong></span><span>PhD, Media and Communications<br>Goldsmiths, University of London</span></p>
+          <p><span><time datetime="2018">2018</time><strong>–</strong><time datetime="2020">2020</time></span><span>MFA, Computational Arts<br>Goldsmiths, University of London</span></p>
+          <p><span><time datetime="2013">2013</time><strong>–</strong><time datetime="2017">2017</time></span><span>BFA, Digital Media Art<br>Sichuan Normal University</span></p>
         </div>
       </section>
       <section>
