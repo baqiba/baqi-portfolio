@@ -1,5 +1,18 @@
 window.PROJECTS = [
   {
+    slug: "plastival",
+    title: "PLASTIVAL: Fireworks Float Forever",
+    year: "2026",
+    type: "3D Animation",
+    duration: "15 min 15 sec",
+    video: "1257053157",
+    description: [
+      "<em>PLASTIVAL</em> is a computer-generated fireworks festival set on a sea made entirely of plastic bags.",
+      "The work began with an observation of my family’s habit of collecting and storing plastic bags. Easily compressed, folded and crumpled, plastic bags demand very little space to keep. Almost everyone can offer a perfectly reasonable explanation for keeping one. I began to wonder whether it is the material properties of plastic bags that encourage their accumulation, or whether, with each bag we keep, we are holding on to an imagined future in which it might become useful.",
+      "Considerable scientific and industrial resources have been devoted to creating a material capable of enduring for generations, while an entire system of consumption has been built around its almost immediate disposal. Emerging from this contradiction, <em>PLASTIVAL</em> stages a celebration of disappearance, juxtaposing the fleeting spectacle of fireworks with the material and affective persistence of plastic bags."
+    ]
+  },
+  {
     slug: "placeholder",
     title: "PLACEHOLDER",
     year: "2026",
