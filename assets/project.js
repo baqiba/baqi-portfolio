@@ -28,10 +28,12 @@ if (!project) {
       <p class="embedded-tool-note">${project.embeddedToolNote || ""}</p>
       <iframe class="embedded-tool-frame" src="../../${project.embeddedTool}" allow="camera; fullscreen" allowfullscreen title="Interval — Video & Live Sequencer"></iframe>
     </section>` : "";
-  const imageSections = (project.imageSections || []).length ? project.imageSections.map(section => section.paragraphs ? `
-    <section class="project-info">
+  const imageSections = (project.imageSections || []).length ? project.imageSections.map(section => section.groups ? `
+    <section class="project-info technical-rider">
       <h2>${section.title}</h2>
-      <div>${section.paragraphs.map(paragraph => `<p>${paragraph}</p>`).join("")}</div>
+      <div>${section.groups.map(group => group.heading
+        ? `<section class="rider-version"><h3>${group.heading}</h3>${group.paragraphs.map(paragraph => `<p>${paragraph}</p>`).join("")}</section>`
+        : `<p>${group.label ? `<strong>${group.label}</strong><br>` : ""}${group.text}</p>`).join("")}</div>
     </section>` : `
     <section class="image-section">
       <h2>${section.title}</h2>

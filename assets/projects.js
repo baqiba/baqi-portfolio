@@ -89,15 +89,25 @@ window.PROJECTS = [
       },
       {
         title: "Technical Rider",
-        paragraphs: [
-          "<em>I Died Once, and I Live On</em> is available in two formats: a fixed screening version and a live cinematic performance.",
-          "<strong>Credits</strong><br>Baqi Ba, 2025.",
-          "<strong>Production Tools</strong><br>The moving image was created using custom ComfyUI workflows with Wan Video for image generation, alongside ChatGPT and DeepSeek.",
-          "<strong>Screening — Format</strong><br>Use the screening file provided by the artist. TouchDesigner is not required for this version.",
-          "<strong>Screening — Display and Sound</strong><br>Play the file locally on a screen or through a projector at its original aspect ratio and playback speed, without cropping or visible controls. Route the soundtrack through the venue’s sound system. Check framing, playback and sound levels before the screening.",
-          "<strong>Live Cinematic Performance — Computer and Software</strong><br>The performance computer must have TouchDesigner installed. Confirm the required version and who will provide the computer with the artist before the event. Test the performance project on that computer during setup.",
-          "<strong>Live Cinematic Performance — Display and Sound</strong><br>Connect the performance computer to the venue’s screen or projector and sound system. Confirm the video and audio connections in advance, and test both outputs during the technical rehearsal.",
-          "<strong>Live Cinematic Performance — Space and Power</strong><br>Agree on a location for the performance station with access to power and a clear cable route to the display and sound equipment. Allow time for setup, a soundcheck and a full technical run-through."
+        groups: [
+          { label: "Credits", text: "Baqi Ba, 2025." },
+          { label: "Production Tools", text: "Custom ComfyUI workflows with Wan Video for image generation, alongside ChatGPT and DeepSeek." },
+          { text: "<em>I Died Once, and I Live On</em> is available in two formats: a fixed screening version and a live cinematic performance." },
+          {
+            heading: "Screening",
+            paragraphs: [
+              "<strong>Format</strong><br>Use the screening file supplied by the artist. TouchDesigner is not required.",
+              "<strong>Display and Sound</strong><br>Play the file locally on a screen or projector at its original aspect ratio and speed, without cropping or visible controls. Route the soundtrack through the venue’s sound system and check playback before the screening."
+            ]
+          },
+          {
+            heading: "Live Cinematic Performance",
+            paragraphs: [
+              "<strong>Computer and Software</strong><br>TouchDesigner must be installed on the performance computer. Confirm the version and who will provide the computer with the artist in advance.",
+              "<strong>Display and Sound</strong><br>Connect the performance computer to the venue’s screen or projector and sound system. Test the video and audio outputs during rehearsal.",
+              "<strong>Space and Power</strong><br>Provide space and power for the performance station, with a clear cable route. Allow time for setup, soundcheck and a technical run-through."
+            ]
+          }
         ]
       },
       {
