@@ -110,7 +110,7 @@ window.PROJECTS = [
         ]
       },
       {
-        title: "Posters for Promotion",
+        title: "Poster",
         images: ["i-died-title.png"]
       },
       {
