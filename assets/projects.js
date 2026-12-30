@@ -9,10 +9,10 @@ window.PROJECTS = [
     video: "1257807067",
     imagesTitle: "Screenshots",
     images: [
-      "placeholder-still-01.jpg",
-      "placeholder-still-02.jpg",
-      "placeholder-still-03.jpg",
-      "placeholder-still-04.jpg"
+      "placeholder-still-01.jpg?v=1080p",
+      "placeholder-still-02.jpg?v=1080p",
+      "placeholder-still-03.jpg?v=1080p",
+      "placeholder-still-04.jpg?v=1080p"
     ]
   },
   {
